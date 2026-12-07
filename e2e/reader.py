@@ -175,7 +175,7 @@ class Reader:
             return {"groups": [group_json(g) for g in answer.event_groups]}
         asked = {"subjects": [meridian.SubjectRef(entity_id=s) for s in query["subject"]]}
         if one("dataset"):
-            asked["sources"] = SourceChoice(named=[one("dataset")])
+            asked["sources"] = SourceChoice(named_datasets=[one("dataset")])
         if path == "/prices":
             if one("kind"):
                 asked["kinds"] = [one("kind")]
