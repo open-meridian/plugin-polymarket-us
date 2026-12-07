@@ -262,10 +262,9 @@ heard, no event group reported, a market of three sides declined, a settled mark
 recorded unasked, final, and read back, both read tools answering what the
 pages show, and `store lake` numbering each row with no holes (`e2e/run.py`
 says each step). The custodian states the contract's ticker under `QCEX`
-beside its own symbol (ruling 199), and core v27's stand-in platform
-(a5da59a), whose venue master holds Polymarket US by its MIC, mints its
-record by it, paying one dollar; each row names the venue by its `VEN-`
-ID, with no miss.
+beside its own symbol, and the harness's stand-in platform, whose venue
+master holds Polymarket US by its MIC, mints its record by it, paying one
+dollar; each row names the venue by its `VEN-` ID, with no miss.
 
     docker run --rm --entrypoint python -v "$PWD/e2e":/e2e:ro \
         -v "$PWD/recordings":/recordings polymarket-us:local /e2e/record.py SLUG ...
